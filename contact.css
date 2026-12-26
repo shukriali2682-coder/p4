@@ -1,0 +1,213 @@
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+}
+
+body {
+
+    font-family: Arial;
+
+    background: #f5f4f1;
+
+}
+
+/* Header */
+
+.header {
+
+    background: #202127;
+
+    color: white;
+
+    padding: 20px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+}
+.header-text h6{
+    color: #d68b6c;
+}
+
+.logo img {
+
+    width: 25px;
+
+}
+.logo span{
+    color: #b68b6c;
+}
+
+.menu a {
+
+    color: white;
+
+    text-decoration: none;
+
+    margin: 10px;
+
+}
+.menu button{
+    background: red;
+    text-decoration: none;
+    color: white;
+}
+.container {
+padding: 35px;
+}
+
+/* CARDS */
+
+.cards {
+display: flex;
+gap: 20px;
+margin-bottom: 45px;
+}
+
+.card {
+background: white;
+padding: 25px;
+width: 33.3%;
+border-radius: 10px;
+}
+
+.card p {
+color: gray;
+margin-top: 8px;
+}
+
+/* CONTENT */
+
+.content {
+display: flex;
+gap: 20px;
+}
+
+.form {
+background: white;
+padding: 25px;
+width: 50%;
+border-radius: 10px;
+}
+
+.form h2 {
+margin-bottom: 20px;
+}
+
+label {
+display: block;
+margin: 12px 0 7px;
+color: #555;
+}
+
+input, select, textarea {
+width: 100%;
+padding: 12px;
+border: 1px solid #ddd;
+border-radius: 7px;
+}
+
+.small {
+display: flex;
+gap: 15px;
+}
+
+.small div {
+width: 50%;
+}
+
+textarea {
+height: 95px;
+}
+
+button {
+background: #b9542d;
+color: white;
+padding: 13px 25px;
+border: none;
+border-radius: 7px;
+margin-top: 15px;
+}
+
+/* MAP */
+
+.map {
+width: 50%;
+}
+
+.map img {
+width: 100%;
+height: 350px;
+object-fit: cover;
+border-radius: 10px;
+}
+
+.hours {
+background: #202127;
+color: white;
+padding: 25px;
+margin-top: 15px;
+border-radius: 10px;
+}
+
+.hours h3 {
+margin-bottom: 20px;
+}
+
+.hours p {
+display: flex;
+justify-content: space-between;
+margin-top: 15px;
+}
+
+
+
+
+.footer {
+
+    background: #1f2228;
+
+    color: white;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    padding: 40px 5%;
+
+}
+
+.footer h2 span {
+
+    color: #e9a17c;
+
+}
+
+.footer h3 {
+
+    margin-bottom: 12px;
+
+}
+
+.footer p {
+
+    color: #bfc2ca;
+
+    line-height: 1.5;
+
+}
+
+.bottom {
+
+    background: #1f2228;
+
+    color: #9298a5;
+
+    padding: 20px 5%;
+
+    border-top: 1px solid #353941;
+}

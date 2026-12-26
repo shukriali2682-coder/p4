@@ -1,0 +1,226 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f5f4f1;
+}
+
+/* Header */
+
+.header:first-of-type {
+    background: #202127;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 45px;
+}
+.logo span{
+    color: #d68b6c;
+}
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    width: 35px;
+}
+
+.logo h1 {
+    font-size: 22px;
+    margin-left: 10px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+.menu button{
+    background: red;
+    color: white;
+
+}
+
+/* Our Agents */
+
+.header:nth-of-type(2) {
+    background: #292d36;
+    color: white;
+    padding: 30px 45px;
+    display: block;
+}
+
+.header h6 {
+    color: #c16a43;
+}
+
+.header:nth-of-type(2) h1 {
+    font-size: 35px;
+}
+
+/* Agent Cards */
+
+.poster {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin: 45px;
+}
+
+.col1, .col2, .col3, .col4 {
+    
+    background: white;
+    width: 25%;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    
+}
+
+.col1 h1, .col2 h1,
+.col3 h1, .col4 h1 {
+    background: #b95730;
+    color: white;
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    margin:  auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.col2 h1 {
+    background: #292d36;
+}
+
+.col3 h1 {
+    background: #718568;
+}
+
+.col4 h1 {
+    background: #95614d;
+}
+
+.col1 h2, .col2 h2,
+.col3 h2, .col4 h2 {
+    font-size: 17px;
+}
+
+.col1 p, .col2 p,
+.col3 p, .col4 p {
+    color: gray;
+}
+
+.col1 h4, .col2 h4,
+.col3 h4, .col4 h4 {
+    font-size: 13px;
+}
+
+
+
+button {
+    background: #292d36;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+/* List Property */
+
+.list-property {
+    background: #292d36;
+    color: white;
+    margin: 45px;
+    padding: 35px;
+    display: flex;
+    align-items: left;
+    justify-content: space-between;
+    border-radius: 12px;
+
+}
+.list-property h1{
+    margin-bottom: 10px;
+
+
+}
+.list-property h6{
+    line-height: 1.7;
+    font-size: 14px;
+
+}
+
+
+.list-property form {
+    background: white;
+    color: black;
+    padding: 25px;
+    width: 58%;
+    border-radius: 10px;
+    display: grid;
+    grid-template-columns: 1fr 1fr ;
+    gap: 10px;
+}
+
+
+.list-property input {
+    width: 48%;
+    padding: 10px;
+    margin: 5px 0;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.list-property button {
+    background: #b95730;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    width: 140px;
+}
+
+/* Footer */
+
+.footer {
+    background: #202127;
+    color: white;
+    padding: 40px 45px;
+    display: flex;
+    justify-content: space-between;
+    text-align: left;
+    height: 350px;
+
+}
+.footer span{
+    color: #d68b6c;
+}
+
+.footer h1 {
+    font-size: 22px;
+}
+
+.footer p {
+    
+    align-items: left;
+     font-size: 15px;
+     text-align: left;
+
+}
+
+.footer a {
+    color: white;
+    text-decoration: none;
+    align-items: left;
+}
+.buttom{
+    align-items: left;
+}

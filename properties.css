@@ -1,0 +1,241 @@
+body {
+         
+    font-family: Arial;
+    background:lightgray;
+    margin: 0;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+/* Header */ 
+
+.header {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 45px;
+    align-items: center;
+    background-color: #292d36;;
+    color: white;
+}
+.header span{
+    color: d68b6c;
+}
+.menu button{
+    background: red;
+    color: white;
+    margin: 10px;
+}
+.header h6{
+
+
+    align-items: left;
+    
+    
+}
+.header p {
+    text-align:left;
+    color: white;
+    align-items: left;
+}
+.header h1{
+    text-align: left;
+}
+.logo span{
+    color: #d68b6c;
+}
+
+.logo {
+
+    font-size: 22px;
+
+    font-weight: bold;
+
+
+}
+
+.logo img {
+
+    width: 40px;
+
+    vertical-align: middle;
+
+}
+
+.menu a {
+
+    text-decoration: none;
+
+    color: white;
+
+    margin-left: 25px;
+    vertical-align: right;
+
+
+}
+.header-text{
+    position: absolute;
+    top: 35px;
+    left: 40px;
+    color: white;
+}
+
+
+/* Properties title */
+
+.header:nth-of-type(2) {
+    background: #292d36;
+    color: white;
+    padding: 30px 45px;
+    display: block;
+    background-size: 22%;
+}
+
+.header h6 {
+    color: #c16a43;
+}
+
+.header:nth-of-type(2) h1 {
+    font-size: 30px;
+}
+
+/* Search form */
+
+form {
+
+    background-color: white;
+
+    padding: 25px;
+
+    margin: 20px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+}
+
+input {
+
+    padding: 12px;
+
+    border: 1px solid #ddd;
+
+
+}
+
+button {
+
+    background-color: red;
+
+    color: white;
+
+    padding: 12px 25px;
+
+    border: none;
+
+}
+
+/* Houses */
+
+.logo {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 20px;
+
+    padding: 20px;
+
+}
+
+.col1, .col2, .col3 {
+
+    background-color: white;
+
+    width: 30%;
+
+    padding-bottom: 15px;
+
+    box-sizing: border-box;
+
+    margin-bottom: 20px;
+    
+
+
+}
+
+.col1 img, .col2 img, .col3 img {
+
+    width: 100%;
+
+    height: 200px;
+
+    object-fit: cover;
+
+}
+
+
+
+
+}
+.col1 h3, .col2 h3, .col3 h3,
+    
+.col1 h3, .col2 h3, .col3 h3,
+
+.col1 p, .col2 h4, .col3 h4 {
+
+    margin-left: 10px;
+
+}
+.logo h4{
+    color: grey;
+}
+.col1 a, .col2 a, .col3 a {
+
+    text-decoration: none;
+
+    color: gray;
+    margin-left: 12px;
+
+}
+
+/* Footer */
+
+.footer {
+    background: #202127;
+    color: white;
+    padding: 40px 45px;
+    display: flex;
+    justify-content: space-between;
+    text-align: left;
+    height: 350px;
+
+}
+.footer span{
+    color: #d68b6c;
+}
+
+.footer h1 {
+    font-size: 22px;
+}
+
+.footer p {
+    
+    align-items: left;
+     font-size: 15px;
+     text-align: left;
+
+}
+
+.footer a {
+    color: white;
+    text-decoration: none;
+    align-items: left;
+}
